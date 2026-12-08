@@ -64,7 +64,6 @@ Background workers convert uploads to 480p, 720p, and 1080p. The REST API expose
 ![AWS Bedrock](https://img.shields.io/badge/AWS_Bedrock-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![Milvus](https://img.shields.io/badge/Milvus-00A1EA?style=flat-square&logo=milvus&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square&logoColor=white)
-**pgvector**
 
 **Frontend**  
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -80,4 +79,4 @@ Background workers convert uploads to 480p, 720p, and 1080p. The REST API expose
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-**GitLab CI/CD**
+![GitLab CI/CD](https://img.shields.io/badge/GitLab_CI_CD-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
