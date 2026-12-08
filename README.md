@@ -24,19 +24,15 @@ I'm a **Software Engineer with 5+ years of experience** building scalable enterp
 
 ### 🚀 Featured Open Source
 
-#### [**gosched**](https://github.com/saikumar305/gosched)
+#### ⏱️ [**gosched**](https://github.com/saikumar305/gosched)
 > Deterministic concurrency testing & schedule-fuzzing CLI and library for Go.
 
 Uses `go/ast` rewriting and deterministic seed replay to systematically surface deadlocks, data races, and atomicity bugs that standard `-race` runs miss.
 
----
+#### 🎬 [**Video Transcoder API**](https://github.com/saikumar305/video_transcoder)
+> Open-source video transcoding service built with Go and FFmpeg.
 
-### 🏆 Engineering Highlights
-
-- **AI Platform & LLM Ops (@ Storable India):** Integrated **MLflow** end-to-end LLM tracing, built a centralized prompt versioning framework (**~40% faster** debugging cycles), and implemented real-time **Socket.IO** Human-in-the-Loop (HITL) escalation.
-- **Distributed Systems & DevOps (@ Storable India):** Designed event-driven microservices with **Dapr Pub/Sub** and optimized Next.js GitLab CI/CD pipelines using **Cloud Native Buildpacks**, slashing build times from **~20 min to <4 min**.
-- **Healthcare GenAI & IDP (@ Exponential AI):** Built a GenAI medical necessity assessment system (**-60% manual effort**, **+35% accuracy**), automated **EDI 835/837** claims reconciliation, and delivered an intelligent email intake pipeline for **Cigna Group** (**-80% manual review**).
-- **Full-Stack & Data Pipelines (@ Coditation Systems):** Boosted Python/SQL data pipeline throughput by **30%**, cut API latency by **20%**, and built a **GPT-4 + LangChain** natural-language BI query interface.
+Background workers convert uploads to 480p, 720p, and 1080p. The REST API exposes job progress, with PostgreSQL storing job state.
 
 ---
 
@@ -68,7 +64,7 @@ Uses `go/ast` rewriting and deterministic seed replay to systematically surface 
 ![AWS Bedrock](https://img.shields.io/badge/AWS_Bedrock-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![Milvus](https://img.shields.io/badge/Milvus-00A1EA?style=flat-square&logo=milvus&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector-4169A1?style=flat-square)
+**pgvector**
 
 **Frontend**  
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -84,13 +80,4 @@ Uses `go/ast` rewriting and deterministic seed replay to systematically surface 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![GitLab CI/CD](https://img.shields.io/badge/GitLab_Pipelines-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
-
----
-
-### 📊 GitHub Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=saikumar305&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saikumar305&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
-</div>
+**GitLab CI/CD**
