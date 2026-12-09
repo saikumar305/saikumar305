@@ -22,7 +22,7 @@ I'm a **Software Engineer with 5+ years of experience** building scalable enterp
 
 ---
 
-### 🚀 Featured Open Source
+### 🚀 Featured
 
 #### ⏱️ [**gosched**](https://github.com/saikumar305/gosched)
 > Deterministic concurrency testing & schedule-fuzzing CLI and library for Go.
